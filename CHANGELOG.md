@@ -5,7 +5,18 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 this project uses [Semantic Versioning](https://semver.org/) — tags look
 like `v0.1.0`, and each one gets its own section below.
 
-## [Unreleased]
+## [0.1.4] - 2026-12-20
+
+### Security
+
+- Updated `golang.org/x/net` and `github.com/gomarkdown/markdown` to clear
+  known vulnerabilities.
+
+### Changed
+
+- Updated `apprise-go` to 0.4.1, `goquery` to 1.14.0 and the base image to
+  Alpine 3.25. Email notifications are now sent as plain text only, without
+  the extra HTML version.
 
 ## [0.1.3] - 2026-09-28
 

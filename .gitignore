@@ -3,3 +3,5 @@
 /voicemails/
 /data/
 .env
+coverage.out
+coverage.html

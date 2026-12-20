@@ -5,3 +5,5 @@ voicemails/
 voicemails.json
 .env
 *.md
+coverage.out
+coverage.html
